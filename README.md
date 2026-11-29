@@ -13,14 +13,14 @@
 
 Aqui estão os trabalhos organizados por área. Clique no nome para abrir a pasta.
 
-- 🗳️ **[TSE Participacao Eleitoral](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_mega_projetos/tse_participacao_eleitoral):** Análise de inatividade eleitoral em 2026 com dados do TSE (Python, MySQL e Power BI).
-- 📊 **[Power BI Dashboards](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/power-bi-dashboards):** Dashboards criados diretamente no Power BI.
-- 📗 **[Excel Exercicios](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/excel-exercicios):** Exercícios práticos de Excel.
-- 🗄️ **[SQL Estudos](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/sql-estudos):** Exercícios de SQL e apostilas de estudo.
-- 🐍 **[Python Utilidades](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/python-utilidades):** Automações em Python.
-- 📄 **[PDF para Excel](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/pdf-para-excel):** Conversão de dados de PDF para planilha.
-- 📑 **[Planilha A & B](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/planilha-a-e-b):** Comparação e tratamento entre duas planilhas.
-- 🧹 **[Tratamento de Dados](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/tratamento-de-dados):** Limpeza e padronização de dados.
+- 🗳️ **[TSE Participacao Eleitoral](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/tse_participacao_eleitoral):** Análise de inatividade eleitoral em 2026 com dados do TSE (Python, MySQL e Power BI).
+- 📊 **[Power BI Dashboards](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/4_PowerBI/projeto_vendas_powerbi):** Dashboards criados diretamente no Power BI.
+- 📗 **[Excel Exercicios](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/3_Excel/excel-exercicios):** Exercícios práticos de Excel.
+- 🗄️ **[SQL Estudos](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/5_SQL):** Exercícios de SQL e apostilas de estudo.
+- 🐍 **[Python Utilidades](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/2_Python):** Automações em Python.
+- 📄 **[PDF para Excel](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/2_Python/pdf-ocr):** Conversão de dados de PDF para planilha.
+- 📑 **[Planilha A & B](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/3_Excel/planilha-a-e-b):** Comparação e tratamento entre duas planilhas.
+- 🧹 **[Tratamento de Dados](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/3_Excel/tratamento-de-dados):** Limpeza e padronização de dados.
 
 ---
 
