@@ -20,7 +20,7 @@ Projetos completos, do dado bruto até o painel final.
 - 💰 **[Rendimento Individual](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/rendimento_individual):** Painel interativo da distribuição de rendimento individual no Brasil em 2025, com microdados da PNAD Contínua/IBGE (Python, Streamlit, Plotly e Pandas).
 - 🚨 **[Criminalidade Patrimonial no RJ](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/criminalidade_patrimonial):** Análise de furtos, roubos e estelionatos no Rio de Janeiro entre 2015 e 2025, com dados do ISP-RJ (Python, Pandas, HTML/CSS/JS e IA generativa).
 - 🌎 **[Fluxo Migratório no Brasil](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/fluxo_migratorio):** Painel interativo do saldo migratório interno e internacional entre 2010 e 2022, com dados do IBGE (HTML/CSS/JS, Chart.js e IA generativa).
-- 🤖 **[Impacto das IA's no Mercado de Trabalho](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/impacto_ia):** <strong>A IA está fechando vagas e causando demissões?</strong> Dois painéis com dados da OIT, OCDE, FGV e Challenger sobre exposição das profissões e impacto no emprego de jovens (Python, Pandas, HTML/CSS/JS, Chart.js e IA generativa).
+- 🤖 **[Impacto das IA no Mercado de Trabalho](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/1_Mega_Projetos/impacto_ia):** <strong>A IA está fechando vagas e causando demissões?</strong> Dois painéis com dados da OIT, OCDE, FGV e Challenger sobre exposição das profissões e impacto no emprego de jovens (Python, Pandas, HTML/CSS/JS, Chart.js e IA generativa).
 
 ### 🧰 Estudos, Exercícios e Automações
 Prática de cada ferramenta e automações do dia a dia.
