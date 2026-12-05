@@ -33,6 +33,7 @@ Prática de cada ferramenta e automações do dia a dia.
 - 📄 **[PDF para Excel](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/2_Python/pdf-ocr):** Conversão de dados de PDF para planilha.
 - 📑 **[Planilha A & B](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/3_Excel/planilha-a-e-b):** Comparação e tratamento entre duas planilhas.
 - 🧹 **[Tratamento de Dados](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/3_Excel/tratamento-de-dados):** Limpeza e padronização de dados.
+- 🎬 **[Edição de Vídeos](https://github.com/matheusbarbosadados/portfolio-dados/tree/main/2_Python/Edi%C3%A7%C3%A3o%20de%20V%C3%ADdeos):** Corte, giro, espelhamento e compressão de vídeos.
 ---
 
 ## 🚀 Tecnologias e ferramentas
