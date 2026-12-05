@@ -110,8 +110,8 @@ Neste momento, estou focado em:
 - 💼 Conquistar minha primeira oportunidade (Estágio) em Banco de Dados ou BI
 - 🗄️ Aprofundar modelagem de dados e consultas avançadas em SQL
 - 📊 Refinar a criação de dashboards voltados à gestão
-- 🐍 Melhorar minha base lógica em Python, reduzindo a dependência da IA
-- 🔧 Desenvolver boas práticas de versionamento no Git/GitHub
+- 🐍 Melhorar minha base lógica em Python, conciliando com a Inteligência Aritificial
+- 🔧 Desenvolver boas práticas de versionamento no GitHub
 
 Ainda estou no início dessa jornada, mas sigo estudando, praticando e documentando.
 
